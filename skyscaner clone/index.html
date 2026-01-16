@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skyscanner Clone</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-left">
+        <h2 class="logo">Skyscanner</h2>
+      </div>
+
+      <div class="nav-right">
+        <a href="#">Help</a>
+        <a href="#">Log in</a>
+      </div>
+    </nav>
+
+    <!-- Hero Content -->
+    <div class="hero-content">
+      <h1>Millions of cheap flights. One simple search.</h1>
+
+      <!-- Tabs -->
+      <div class="tabs">
+        <button class="tab active">Flights</button>
+        <button class="tab">Hotels</button>
+        <button class="tab">Cars</button>
+      </div>
+
+      <!-- Search Box -->
+      <div class="search-box">
+        <!-- Trip Type -->
+        <div class="field small">Return</div>
+
+        <!-- From -->
+        <div class="field">
+          <label>From</label>
+          <input type="text" placeholder="City or airport" />
+        </div>
+
+        <!-- To -->
+        <div class="field">
+          <label>To</label>
+          <input type="text" placeholder="Country, city or airport" />
+        </div>
+
+        <!-- Depart -->
+        <div class="field">
+          <label>Depart</label>
+          <input type="date" />
+        </div>
+
+        <!-- Return -->
+        <div class="field">
+          <label>Return</label>
+          <input type="date" />
+        </div>
+
+        <!-- Travellers -->
+        <div class="field">
+          <label>Travellers</label>
+          <input type="text" placeholder="1 Adult, Economy" />
+        </div>
+
+        <!-- Search Button -->
+        <button class="search-btn">Search</button>
+      </div>
+
+      <!-- Options -->
+      <div class="options">
+        <label><input type="checkbox" /> Add nearby airports</label>
+        <label><input type="checkbox" /> Direct flights</label>
+        <label><input type="checkbox" checked /> Add a hotel</label>
+      </div>
+    </div>
+  </section>
+
+
+
+
+   <div class="travel-card">
+        <!-- Decorative elements -->
+        <div class="decoration dec-1"></div>
+        <div class="decoration dec-2"></div>
+        
+        <div class="card-header">
+            <h1 class="header-text">Can't decide where to go?</h1>
+            <p class="subheader-text">Explore every destination</p>
+        </div>
+        
+        <div class="card-content">
+            <i class="fas fa-globe-americas world-icon"></i>
+            
+            <div class="search-container">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" placeholder="Search flights Everywhere">
+            </div>
+            
+            <button class="search-button">
+                <i class="fas fa-plane button-icon"></i>
+                Search Flights
+            </button>
+        </div>
+        
+        <div class="card-footer">
+            <p class="footer-text">Find the perfect getaway with our <span class="highlight">Everywhere Search</span> tool</p>
+        </div>
+        
+    </div>
+    <!-- Add this RIGHT AFTER <div class="travel-card"> -->
+<div class="card-image">
+    <img src="css/Capture 6.PNG" alt="Beautiful travel destination">
+</div>
+
+
+
+<!-- FAQ SECTION -->
+<section class="faq-section">
+  <h2>Booking flights with Skyscanner</h2>
+
+  <div class="faq-grid">
+    <!-- Left column -->
+    <div class="faq-column">
+      <div class="faq-item">
+        <button class="faq-question">
+          How does Skyscanner work?
+          <span class="icon">⌄</span>
+        </button>
+        <div class="faq-answer">
+          Skyscanner compares flights from multiple airlines and travel providers to help you find the best options.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          How can I find the cheapest flight?
+          <span class="icon">⌄</span>
+        </button>
+        <div class="faq-answer">
+          Use flexible dates and compare across different airlines to find cheaper fares.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Do I book my flight with Skyscanner?
+          <span class="icon">⌄</span>
+        </button>
+        <div class="faq-answer">
+          Skyscanner redirects you to airlines or travel agents to complete your booking.
+        </div>
+      </div>
+    </div>
+
+    <!-- Right column -->
+    <div class="faq-column">
+      <div class="faq-item">
+        <button class="faq-question">
+          Does Skyscanner do hotels too?
+          <span class="icon">⌄</span>
+        </button>
+        <div class="faq-answer">
+          Yes, Skyscanner also compares hotel prices from multiple providers.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          What about car hire?
+          <span class="icon">⌄</span>
+        </button>
+        <div class="faq-answer">
+          You can compare car hire deals from trusted providers.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          What’s a Price Alert?
+          <span class="icon">⌄</span>
+        </button>
+        <div class="faq-answer">
+          Price Alerts notify you when flight prices change.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="region">
+      Nigeria · English (UK) · ₦ NGN
+    </div>
+  </div>
+
+  <div class="footer-links">
+    <div class="footer-column">
+      <h4>Help</h4>
+      <a href="#">Privacy Settings</a>
+      <a href="#">Log in</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Cookie policy</h4>
+      <a href="#">Privacy policy</a>
+      <a href="#">Terms of service</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Explore</h4>
+      <a href="#">Company</a>
+      <a href="#">Partners</a>
+    </div>
+  </div>
+</footer>
+
+
+</body>
+</html>
